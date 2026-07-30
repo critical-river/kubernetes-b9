@@ -371,3 +371,42 @@ helm status <resourceName> --show-resources
 
 
 helm uninstall mavenwebapp -n <NS>
+
+regular and important commands used in the Helm daily basis
+------------------------------------------------------------
+
+# Create a chart
+helm create webapp-chart
+
+# Validate it
+helm lint webapp-chart
+
+# Preview the rendered manifests
+helm template durgaapp webapp-chart
+
+# Install the chart
+helm install durgaapp webapp-chart
+
+# List releases
+helm list
+
+# Check release status
+helm status durgaapp
+
+# Show release history
+helm history durgaapp
+
+# Show values currently used
+helm get values durgaapp
+
+# Upgrade the release
+helm upgrade durgaapp webapp-chart
+
+# Upgrade and change replicas
+helm upgrade durgaapp webapp-chart --set replicaCount=4
+
+# Roll back to revision 1
+helm rollback durgaapp 1
+
+# Remove the release
+helm uninstall durgaapp
