@@ -1,31 +1,6 @@
 Kubernetes Objects  / API resources [kubectl api-resources]
 ====================================
 
-Pod
-ReplicationController
-ReplicaSet
-DaemonSet
-Deployment
-StatefulSet
-
-namespace
-
-
-
-ConfigMap
-Secret
-
-Service
-NetworkPolicies
-Ingress
-
-
-PersistentVolumeClaim
-PersistentVolume
-
-
-
-
 what is cluster?
 ================
 
@@ -34,20 +9,14 @@ It is group of k8s servers/nodes.
 what is node?
 =============
 
-
 How to list all k8s resources?
 ==============================
 
 kubectl api-resources
 
-
-
-
 kubectl create namespace <NN>
 
 kubectl create ns testing-ns
-
-
 
 k8s nameSpaces
 ==============
